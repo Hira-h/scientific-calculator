@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pink Scientific Calculator</title>
+
+    <!-- Google Fonts -->
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="./style.css">
+
+</head>
+
+<body>
+
+    <div class="calculator">
+
+        <!-- Header -->
+
+        <div class="header">
+
+            <div>
+                <h2>Scientific Calculator</h2>
+                <!-- <p>Pink Edition</p> -->
+            </div>
+
+            <button id="themeBtn">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+        </div>
+
+        <!-- History -->
+
+        <div id="history"></div>
+
+        <!-- Display -->
+
+        <input
+            type="text"
+            id="display"
+            placeholder="0"
+            readonly>
+
+        <!-- Buttons -->
+
+        <div class="buttons">
+
+            <!-- Row 1 -->
+
+            <button class="pink" onclick="clearDisplay()">AC</button>
+
+            <button class="pink" onclick="deleteLast()">
+                <i class="fa-solid fa-delete-left"></i>
+            </button>
+
+            <button onclick="append('(')">(</button>
+
+            <button onclick="append(')')">)</button>
+
+            <button onclick="append('/')">÷</button>
+
+            <!-- Row 2 -->
+
+            <button onclick="scientific('sin(')">sin</button>
+
+            <button onclick="scientific('cos(')">cos</button>
+
+            <button onclick="scientific('tan(')">tan</button>
+
+            <button onclick="append('*')">×</button>
+
+            <button onclick="scientific('log(')">log</button>
+
+            <button onclick="scientific('ln(')">ln</button>
+
+            <button onclick="scientific('sqrt(')">√</button>
+
+            <button onclick="append('-')">−</button>
+
+            <!-- Row 3 -->
+
+            <button onclick="append('7')">7</button>
+
+            <button onclick="append('8')">8</button>
+
+            <button onclick="append('9')">9</button>
+
+            <button onclick="append('+')">+</button>
+
+            <button onclick="append('4')">4</button>
+
+            <button onclick="append('5')">5</button>
+
+            <button onclick="append('6')">6</button>
+
+            <button onclick="square()">x²</button>
+
+            <!-- Row 4 -->
+
+            <button onclick="append('1')">1</button>
+
+            <button onclick="append('2')">2</button>
+
+            <button onclick="append('3')">3</button>
+
+            <button onclick="power()">xʸ</button>
+
+            <button onclick="append('0')">0</button>
+
+            <button onclick="append('.')">.</button>
+
+            <button onclick="factorial()">x!</button>
+
+            <button class="equal" onclick="calculate()">=</button>
+
+            <!-- Row 5 -->
+
+            <button onclick="append('Math.PI')">π</button>
+
+            <button onclick="append('Math.E')">e</button>
+
+            <button onclick="percentage()">%</button>
+
+            <button onclick="inverse()">1/x</button>
+
+            <button onclick="cube()">x³</button>
+
+            <button onclick="tenPower()">10ˣ</button>
+
+            <button onclick="expPower()">eˣ</button>
+
+            <button onclick="randomNumber()">Rand</button>
+
+            <!-- Row 6 -->
+
+            <button onclick="memoryClear()">MC</button>
+
+            <button onclick="memoryRecall()">MR</button>
+
+            <button onclick="memoryAdd()">M+</button>
+
+            <button onclick="memorySubtract()">M−</button>
+
+            <button onclick="toBinary()">BIN</button>
+
+            <button onclick="toOctal()">OCT</button>
+
+            <button onclick="toHex()">HEX</button>
+
+            <button onclick="toggleMode(this)">DEG</button>
+
+        </div>
+
+    </div>
+
+    <script src="./app.js"></script>
+
+</body>
+
+</html
